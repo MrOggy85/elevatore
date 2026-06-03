@@ -1,0 +1,5 @@
+node_modules/
+api/client/
+client/dist/
+.DS_Store
+*.log

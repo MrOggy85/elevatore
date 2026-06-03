@@ -1,0 +1,79 @@
+.panel {
+  width: 240px;
+  flex: 0 0 240px;
+  background: #fff;
+  border: 1.5px solid #1c1c1c;
+  border-radius: 14px;
+  padding: 16px;
+  margin-left: 12px;
+  box-shadow: 0 4px 0 #1c1c1c22;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.heading {
+  font-size: 16px;
+  font-weight: 800;
+  margin: 0 0 4px 0;
+  color: #1c1c1c;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.fieldLabel {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 13px;
+  font-weight: 700;
+  color: #1c1c1c;
+}
+
+.fieldValue {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 14px;
+  background: #ffd166;
+  border: 1.4px solid #1c1c1c;
+  border-radius: 6px;
+  padding: 1px 6px;
+}
+
+.slider {
+  width: 100%;
+  appearance: none;
+  height: 6px;
+  border-radius: 3px;
+  background: #eee3c8;
+  border: 1.4px solid #1c1c1c;
+  outline: none;
+}
+
+.slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #c7e9ff;
+  border: 1.4px solid #1c1c1c;
+  cursor: pointer;
+}
+
+.slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #c7e9ff;
+  border: 1.4px solid #1c1c1c;
+  cursor: pointer;
+}
+
+.hint {
+  font-size: 11px;
+  color: #1c1c1c88;
+  margin-top: -2px;
+}

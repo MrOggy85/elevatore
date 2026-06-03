@@ -1,0 +1,92 @@
+.car {
+  position: absolute;
+  left: 4px;
+  right: 4px;
+  top: 0;
+  height: calc(100% / var(--floors));
+  /* translateY percentage is relative to the element's own height, which equals one floor's height, so we multiply by the integer-floor count to move whole floors. */
+  transform: translateY(calc((var(--floors) - var(--floor)) * 100%));
+  transition: transform 110ms linear;
+  border: 1.5px solid #1c1c1c;
+  border-radius: 10px;
+  background: #c7e9ff;
+  box-shadow: 0 2px 0 #1c1c1c33;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.carMoving {
+  background: #bfd9ff;
+}
+
+.carDoorsOpen {
+  background: #d8f3ff;
+}
+
+.doorWrap {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  pointer-events: none;
+}
+
+.door {
+  flex: 1;
+  background: #fdfcf5;
+  border: 1.5px solid #1c1c1c;
+  transition: transform 350ms ease;
+}
+
+.doorL {
+  border-right: none;
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+
+.doorR {
+  border-left: none;
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+.doorsOpenL {
+  transform: translateX(-100%);
+}
+
+.doorsOpenR {
+  transform: translateX(100%);
+}
+
+.passengers {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  padding: 4px;
+  align-content: flex-end;
+  justify-content: center;
+  width: 100%;
+}
+
+.passengerDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1.2px solid #1c1c1c;
+}
+
+.floorReadout {
+  position: absolute;
+  top: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 10px;
+  font-weight: 700;
+  background: #1c1c1c;
+  color: #ffd166;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-family: ui-monospace, Menlo, monospace;
+}

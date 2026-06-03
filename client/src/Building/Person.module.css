@@ -1,0 +1,71 @@
+.person {
+  position: absolute;
+  bottom: 4px;
+  width: 28px;
+  height: 44px;
+  left: calc(var(--x) * (100% - 28px));
+  transition: left 220ms linear, opacity 220ms linear;
+}
+
+.arriving,
+.leaving {
+  animation: bob 420ms ease-in-out infinite;
+}
+
+.waiting {
+  animation: idle 1.6s ease-in-out infinite;
+}
+
+.leaving {
+  opacity: 0.9;
+}
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-2px); }
+}
+
+@keyframes idle {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-1px); }
+}
+
+.legSwingL {
+  transform-origin: 14px 30px;
+  animation: legL 420ms ease-in-out infinite;
+}
+
+.legSwingR {
+  transform-origin: 14px 30px;
+  animation: legR 420ms ease-in-out infinite;
+}
+
+@keyframes legL {
+  0%, 100% { transform: rotate(-18deg); }
+  50%      { transform: rotate(18deg); }
+}
+
+@keyframes legR {
+  0%, 100% { transform: rotate(18deg); }
+  50%      { transform: rotate(-18deg); }
+}
+
+.badge {
+  position: absolute;
+  top: -2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 18px;
+  height: 18px;
+  border: 1.4px solid #1c1c1c;
+  border-radius: 50%;
+  background: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  color: #1c1c1c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: ui-monospace, Menlo, monospace;
+  z-index: 2;
+}
