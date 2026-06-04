@@ -1,7 +1,6 @@
 {
   "permissions": {
     "allow": [
-      "Bash(./node_modules/.bin/tsc *)",
       "Bash(deno task *)",
       "Bash(deno run *)",
       "mcp__chrome-devtools__resize_page",
